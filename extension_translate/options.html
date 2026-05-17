@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Shift Translate Settings</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      padding: 20px;
+      max-width: 400px;
+      margin: 0 auto;
+      color: #333;
+    }
+    h1 { font-size: 18px; margin-bottom: 20px; }
+    .field { margin-bottom: 16px; }
+    label { display: block; font-weight: 600; font-size: 13px; margin-bottom: 4px; }
+    input, select {
+      width: 100%;
+      padding: 8px 10px;
+      border: 1px solid #ccc;
+      border-radius: 4px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+    button {
+      background: #4a90d9;
+      color: white;
+      border: none;
+      padding: 8px 20px;
+      border-radius: 4px;
+      font-size: 14px;
+      cursor: pointer;
+    }
+    button:hover { background: #357abd; }
+    #status {
+      margin-top: 12px;
+      font-size: 13px;
+      color: #2e7d32;
+    }
+  </style>
+</head>
+<body>
+  <h1>Shift Translate Settings</h1>
+
+  <div class="field">
+    <label for="dismissSeconds">Auto-dismiss (seconds)</label>
+    <input type="number" id="dismissSeconds" min="1" max="30" value="5">
+  </div>
+
+  <div class="field">
+    <label for="targetLang">Target language</label>
+    <select id="targetLang">
+      <option value="vi">Vietnamese (VI)</option>
+      <option value="en">English (EN)</option>
+      <option value="ja">Japanese (JA)</option>
+      <option value="ko">Korean (KO)</option>
+      <option value="zh">Chinese (ZH)</option>
+      <option value="fr">French (FR)</option>
+      <option value="de">German (DE)</option>
+      <option value="es">Spanish (ES)</option>
+    </select>
+  </div>
+
+  <button id="saveBtn">Save</button>
+  <div id="status"></div>
+
+  <script src="options.js"></script>
+</body>
+</html>
